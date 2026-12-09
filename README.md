@@ -2,7 +2,7 @@
 
 **Environmental scientist and geospatial analyst.** I turn field observations into spatial data that holds up to scrutiny, from seabird colonies on Alcatraz to LiDAR point clouds of abandoned mine shafts in the Sierra foothills.
 
-M.S. candidate in Geographic Information Science at San Francisco State University · FAA Part 107 UAS pilot · U.S. Army veteran · San Francisco, CA
+M.S. student in Geographic Information Science at San Francisco State University · FAA Part 107 UAS pilot · U.S. Army veteran · San Francisco, CA
 
 ---
 
