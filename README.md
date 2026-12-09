@@ -17,6 +17,8 @@ An ArcGIS Pro + Python workflow that finds abandoned mine shafts and adits in Li
 | **Iowa Hill mine shafts** | Mapping abandoned mine shafts from LiDAR terrain models | ArcGIS Pro, ArcPy, LiDAR |
 | **Sugar Pine Dam 3D** | 3D reconstruction of the dam and reservoir from drone imagery | Agisoft Metashape, CloudCompare |
 | **[X500 survey drone](https://github.com/Stayoutdoors/x500-survey-drone)** | Survey UAS built from the frame up for my thesis fieldwork; first test flights done, mapping missions next | ArduCopter 4.7 / Pixhawk 6X, Jetson Orin Nano, ROS 2 Humble, MAVROS, H-RTK F9P GNSS, QGroundControl |
+| **Mare Island 3D model** | Drone survey of an abandoned concrete building on Mare Island, processed into an orthophoto and 3D model; case study in progress | DJI drone imagery, WebODM / OpenDroneMap |
+| **Geospatial homelab** | Always-on Linux server rebuilt from a 2012 Mac mini: runs drone photogrammetry, network file shares, DNS ad blocking and secure remote access; PostGIS database next | Ubuntu Server, Docker, WebODM, Samba, Pi-hole, Tailscale, Cockpit, PostGIS (planned) |
 
 ### Field background
 - **National Park Service, Golden Gate NRA (2026).** Seabird monitoring and wildlife disease sampling on Alcatraz Island. Built the ArcGIS Pro feature classes and attribute schemas behind the park's forage-monitoring data.
@@ -25,8 +27,8 @@ An ArcGIS Pro + Python workflow that finds abandoned mine shafts and adits in Li
 - AAUS scientific diver · FCC-licensed radio operator
 
 ### Tools
-- **GIS & remote sensing:** ArcGIS Pro · ArcPy · LiDAR processing · Agisoft Metashape · CloudCompare · ESA SNAP · Google Earth Engine · AutoCAD
-- **Programming:** Python · R · SQL · Linux · Git/GitHub
+- **GIS & remote sensing:** ArcGIS Pro · ArcPy · LiDAR processing · Agisoft Metashape · WebODM · CloudCompare · ESA SNAP · Google Earth Engine · AutoCAD
+- **Programming:** Python · R · SQL · Linux (Ubuntu Server) · Docker · Git/GitHub
 - **UAS:** ArduPilot · Pixhawk · QGroundControl · ROS 2 · NVIDIA Jetson
 
 ### Contact
