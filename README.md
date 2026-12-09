@@ -17,8 +17,8 @@ An ArcGIS Pro + Python workflow that finds abandoned mine shafts and adits in Li
 | **Iowa Hill mine shafts** | Mapping abandoned mine shafts from LiDAR terrain models | ArcGIS Pro, ArcPy, LiDAR |
 | **Sugar Pine Dam 3D** | 3D reconstruction of the dam and reservoir from drone imagery | Agisoft Metashape, CloudCompare |
 | **[X500 survey drone](https://github.com/Stayoutdoors/x500-survey-drone)** | Survey UAS built from the frame up for my thesis fieldwork; first test flights done, mapping missions next | ArduCopter 4.7 / Pixhawk 6X, Jetson Orin Nano, ROS 2 Humble, MAVROS, H-RTK F9P GNSS, QGroundControl |
-| **Mare Island 3D model** | Drone survey of an abandoned concrete building on Mare Island, processed into an orthophoto and 3D model; case study in progress | DJI drone imagery, WebODM / OpenDroneMap |
-| **Geospatial homelab** | Always-on Linux server rebuilt from a 2012 Mac mini: runs drone photogrammetry, network file shares, DNS ad blocking and secure remote access; PostGIS database next | Ubuntu Server, Docker, WebODM, Samba, Pi-hole, Tailscale, Cockpit, PostGIS (planned) |
+| **[Mare Island 3D model](https://github.com/Stayoutdoors/Mare-Island-Bando-3D-Model)** | Drone survey of an abandoned concrete building on Mare Island, processed into an orthophoto and textured 3D model ([interactive viewer](https://stayoutdoors.github.io/Mare-Island-Bando-3D-Model/)) | DJI Mini 5 Pro, WebODM / OpenDroneMap, exiftool, model-viewer |
+| **[Geospatial homelab](https://github.com/Stayoutdoors/geospatial-homelab)** | Always-on Linux server rebuilt from a 2012 Mac mini: runs drone photogrammetry, network file shares, DNS ad blocking and secure remote access; PostGIS database next | Ubuntu Server, Docker, WebODM, Samba, Pi-hole, Tailscale, Cockpit, PostGIS (planned) |
 
 ### Field background
 - **National Park Service, Golden Gate NRA (2026).** Seabird monitoring and wildlife disease sampling on Alcatraz Island. Built the ArcGIS Pro feature classes and attribute schemas behind the park's forage-monitoring data.
