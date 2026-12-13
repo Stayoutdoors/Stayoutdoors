@@ -14,6 +14,8 @@ An ArcGIS Pro + Python workflow that finds abandoned mine shafts and adits in Li
 ### Projects
 | Project | What it is | Stack |
 |---|---|---|
+| **[Legacy roads and ditches at Iowa Hill](https://github.com/Stayoutdoors/iowa-hill-legacy-features)** | Supervised classification of 1 m LiDAR terrain derivatives to map legacy roads and water ditches under forest canopy, comparing random and spatial validation | R (terra, rpart), Python (rasterio), ArcGIS Pro, USGS 3DEP LiDAR |
+| **[Sky-view factor in R](https://github.com/Stayoutdoors/sky-view-factor-r)** | Reusable R function that calculates sky-view factor from a DEM (Zakšek et al. 2011), with a step-by-step lesson | R, terra |
 | **Iowa Hill mine shafts** | Mapping abandoned mine shafts from LiDAR terrain models | ArcGIS Pro, ArcPy, LiDAR |
 | **Sugar Pine Dam 3D** | 3D reconstruction of the dam and reservoir from drone imagery | Agisoft Metashape, CloudCompare |
 | **[X500 survey drone](https://github.com/Stayoutdoors/x500-survey-drone)** | Survey UAS built from the frame up for my thesis fieldwork; first test flights done, mapping missions next | ArduCopter 4.7 / Pixhawk 6X, Jetson Orin Nano, ROS 2 Humble, MAVROS, H-RTK F9P GNSS, QGroundControl |
